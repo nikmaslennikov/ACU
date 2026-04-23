@@ -1,0 +1,54 @@
+###############################
+# Build & Publish Artifacts
+###############################
+bin/
+obj/
+publish/
+runtimes/
+*.dll
+*.exe
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+*.dll.config
+
+###############################
+# ACU Build Output (your folder)
+###############################
+ACU_V49_004 04152025/
+
+###############################
+# Logs, caches, temp files
+###############################
+*.log
+*.cache
+*.tmp
+
+###############################
+# Config & data files
+###############################
+*.json
+*.xml
+*.txt
+*.rtp
+
+###############################
+# Visual Studio / VS Code
+###############################
+.vscode/
+.vs/
+*.user
+*.suo
+
+###############################
+# OS-generated files
+###############################
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+###############################
+# NuGet
+###############################
+*.nupkg
+packages/
