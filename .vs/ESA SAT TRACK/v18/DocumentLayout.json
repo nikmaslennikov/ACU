@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Projects\\ESA_ACU\\InProcess\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\mainform.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\guicontrol.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\guicontrol.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\time.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\time.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\azel2xy.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\azel2xy.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\variables.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\variables.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|c:\\projects\\esa_acu\\inprocess\\esa sat track lib\\bbordner.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{9C4B1678-7824-4ECB-9F83-D2D4E586CA6A}|ESA SAT TRACK LIB\\ESA_ACU.vbproj|solutionrelative:esa sat track lib\\bbordner.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "time.vb",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\time.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\time.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\time.vb",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\time.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-15T15:57:10.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AzEl2XY.vb",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\AzEl2XY.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\AzEl2XY.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\AzEl2XY.vb",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\AzEl2XY.vb",
+              "ViewState": "AgIAABwAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-04-09T15:46:38.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Variables.vb",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\Variables.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\Variables.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\Variables.vb",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\Variables.vb",
+              "ViewState": "AgIAANkAAAAAAAAAAAAIwPAAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-26T00:57:53.698Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "BBordner.vb",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\BBordner.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\BBordner.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\BBordner.vb",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\BBordner.vb",
+              "ViewState": "AgIAAKoAAAAAAAAAAAAuwIwAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-26T00:56:58.89Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GuiControl.vb",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\GuiControl.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\GuiControl.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\GuiControl.vb",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\GuiControl.vb",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAawBsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-24T18:58:04.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainForm.vb",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\MainForm.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\MainForm.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\MainForm.vb*",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\MainForm.vb*",
+              "ViewState": "AgIAADENAAAAAAAAAAAAADgNAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-23T21:26:58.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainForm.vb [Design]",
+              "DocumentMoniker": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\MainForm.vb",
+              "RelativeDocumentMoniker": "ESA SAT TRACK LIB\\MainForm.vb",
+              "ToolTip": "C:\\Projects\\ESA_ACU\\InProcess\\ESA SAT TRACK LIB\\MainForm.vb [Design]*",
+              "RelativeToolTip": "ESA SAT TRACK LIB\\MainForm.vb [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-03-20T19:44:11.816Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
