@@ -1,0 +1,26 @@
+{
+  "TleDataPath": "C:\\ACU_CNFG\\LEO_TLE\\leo_tle.txt",
+  "ObserverLocationListPath": "C:\\ACU_CNFG\\Cnfg\\esa_loc.txt",
+  "ObserverLocationNameSelection": "home",
+  "AntennaIP": "192.168.10.253",
+  "AntennaPort": 502,
+  "CLIIPAddress": "192.168.0.236",
+  "CLIPort": 2001,
+  "SatellitesToObserve": null,
+  "SatelliteToTrack": null,
+  "ProjectName": "esa_1",
+  "ObserverGeoLocation": {
+    "Latitude": {
+      "Degrees": 33.01,
+      "Radians": 0.111111
+    },
+    "Longitude": {
+      "Degrees": -96.67,
+      "Radians": -2.222222222
+    },
+    "Altitude": 0.2
+  },
+  "ObserverTimeZoneID": "Pacific Standard Time",
+  "AutoDST": true,
+  "UTCOffset": "-08:00"
+}

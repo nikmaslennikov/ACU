@@ -1,0 +1,12 @@
+[
+  {
+    "LocationName": "home",
+    "LocationCoordinates": {
+      "Latitude": 4.45,
+      "Longitude": -1.5,
+      "Altitude": 4.0
+    },
+    "TimeZone": "(UTC-08:00) Pacific Time (US & Canada)",
+    "ObserveDST": true
+  }
+]
